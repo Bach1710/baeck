@@ -1,0 +1,5 @@
+{
+  "name": "Realtime Chat App",
+  "description": "A complete production-ready real-time chat web application similar to Messenger / Discord using Firebase.",
+  "requestFramePermissions": []
+}
